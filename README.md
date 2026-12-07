@@ -1,4 +1,4 @@
-# Smart Door Guard
+# Smart Door Alarm Guard
 
 A DIY smart door alarm built around an ESP32. It sounds a local siren on its own, and (optionally) reports to a backend so you can arm or disarm it remotely, watch the door live and get push alerts.
 

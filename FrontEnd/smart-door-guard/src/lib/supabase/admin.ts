@@ -1,0 +1,10 @@
+import "server-only";
+import { createClient } from "@supabase/supabase-js";
+import { requireEnv } from "../env";
+
+/** Service-role client. Bypasses RLS. Server only: never import from a Client Component. */
+export function getSupabaseAdmin() {
+  return createClient(requireEnv("NEXT_PUBLIC_SUPABASE_URL"), requireEnv("SUPABASE_SERVICE_ROLE_KEY"), {
+    auth: { persistSession: false, autoRefreshToken: false },
+  });
+}

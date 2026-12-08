@@ -2,6 +2,7 @@
 
 A DIY smart door alarm built around an ESP32. It sounds a local siren on its own, and (optionally) reports to a backend so you can arm or disarm it remotely, watch the door live and get push alerts.
 Click "view raw" in "Smart_Door_Alarm_Device_Demonstration.mp4" to watch we demonstrate our device!
+[https://github.com/MinhDuyNguyen2812/Smart-Door-System/blob/main/Door_Smart_Alarm_Device_Demonstration_Video.mp4](https://github.com/MinhDuyNguyen2812/Smart-Door-System/blob/main/Door_Smart_Alarm_Device_Demonstration_Video.mp4)
 ```
  ┌──────────────── at the door ────────────────┐         ┌──────── cloud / home server ────────┐        ┌── you ──┐
  │ reed switch · PIR · photodiode · button     │  HTTP   │  Express + SQLite   (v1, local)      │  push  │  ntfy   │
